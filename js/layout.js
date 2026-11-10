@@ -90,7 +90,7 @@
       '<div><h5>' + esc(T('Italy Abroad')) + '</h5><ul><li><a href="' + ROOT + 'culture.html">' + esc(T('Culture')) + '</a></li><li><a href="' + ROOT + 'communities.html">' + esc(T('Communities')) + '</a></li><li><a href="' + ROOT + 'events.html">' + esc(T('Events')) + '</a></li></ul></div>' +
       '<div><h5>' + esc(T('Plan a Visit')) + '</h5><ul><li><a href="' + ROOT + 'visit-italy.html">' + esc(T('Visit Italy')) + '</a></li><li><a href="' + ROOT + 'food-drink.html">' + esc(T('Food & Drink')) + '</a></li><li><a href="' + ROOT + 'retail.html">' + esc(T('Retail')) + '</a></li></ul></div>' +
       '</div>' +
-      '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + ' OneClick Italy · <a href="mailto:info@oneclickitaly.com">info@oneclickitaly.com</a></span>' +
+      '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + ' OneClick Italy · <a href="mailto:info@oneclickitaly.com">info@oneclickitaly.com</a> · <a href="https://one-click-world.com" target="_blank" rel="noopener">Part of OneClick World</a></span>' +
       '<span><a href="#">' + esc(T('Privacy')) + '</a> · <a href="#">' + esc(T('Terms')) + '</a></span></div>' +
       '</div></footer>';
   }
