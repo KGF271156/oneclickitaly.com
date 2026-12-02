@@ -20,7 +20,7 @@
   }
   var param = (location.search.match(/[?&]lang=(en|it)\b/) || [])[1];
   if (param) store('oci-lang', param);
-  var LANG = param || store('oci-lang') || 'en';
+  var LANG = param || store('oci-lang') || window.OCI_DEFAULT_LANG || 'en';  // a page can set OCI_DEFAULT_LANG (the notice board opens in the local language)
   if (LANG !== 'it') LANG = 'en';
   window.OCI_LANG = LANG;
   document.documentElement.lang = LANG;
@@ -78,7 +78,7 @@
       '</div>' + langSwitch() +
       '<button class="nav-toggle" aria-label="' + esc(T('Menu')) + '" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
-      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '</nav>' +
+      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '<a href="' + ROOT + 'noticeboard.html"' + (/noticeboard\.html$/.test(here) ? ' class="is-active" aria-current="page"' : '') + '>' + esc(T('Notice Board')) + '</a>' + '</nav>' +
       '</header>';
   }
   function footerHTML() {
@@ -87,7 +87,7 @@
       '<div class="footer-brand"><a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Italy</a>' +
       '<p>' + esc(T('A live digital window into every region, city and community of Italy.')) + '</p></div>' +
       '<div><h5>' + esc(T('Explore')) + '</h5><ul><li><a href="' + ROOT + 'regions/index.html">' + esc(T('Regions')) + '</a></li><li><a href="' + ROOT + 'news.html">' + esc(T('News')) + '</a></li><li><a href="' + ROOT + 'live-italy.html">' + esc(T('Live Italy')) + '</a></li></ul></div>' +
-      '<div><h5>' + esc(T('Italy Abroad')) + '</h5><ul><li><a href="' + ROOT + 'culture.html">' + esc(T('Culture')) + '</a></li><li><a href="' + ROOT + 'communities.html">' + esc(T('Communities')) + '</a></li><li><a href="' + ROOT + 'events.html">' + esc(T('Events')) + '</a></li></ul></div>' +
+      '<div><h5>' + esc(T('Italy Abroad')) + '</h5><ul><li><a href="' + ROOT + 'culture.html">' + esc(T('Culture')) + '</a></li><li><a href="' + ROOT + 'communities.html">' + esc(T('Communities')) + '</a></li><li><a href="' + ROOT + 'noticeboard.html">' + esc(T('Notice Board')) + '</a></li><li><a href="' + ROOT + 'events.html">' + esc(T('Events')) + '</a></li></ul></div>' +
       '<div><h5>' + esc(T('Plan a Visit')) + '</h5><ul><li><a href="' + ROOT + 'visit-italy.html">' + esc(T('Visit Italy')) + '</a></li><li><a href="' + ROOT + 'food-drink.html">' + esc(T('Food & Drink')) + '</a></li><li><a href="' + ROOT + 'retail.html">' + esc(T('Retail')) + '</a></li></ul></div>' +
       '</div>' +
       '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + ' OneClick Italy · <a href="mailto:info@oneclickitaly.com">info@oneclickitaly.com</a> · <a href="https://one-click-world.com" target="_blank" rel="noopener">Part of OneClick World</a></span>' +
