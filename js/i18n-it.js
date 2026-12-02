@@ -849,5 +849,25 @@ window.OCI_DICT_IT = {
  "Please add your name, where you are, and a message.": "Inserisci il tuo nome, dove ti trovi e un messaggio.",
  "Posting...": "Pubblicazione in corso...",
  "Thanks, your post is up! It will show for everyone within a couple of minutes.": "Grazie, il tuo messaggio è online! Sarà visibile a tutti entro un paio di minuti.",
- "Something went wrong. Please try again in a moment.": "Qualcosa è andato storto. Riprova tra un momento."
+ "Something went wrong. Please try again in a moment.": "Qualcosa è andato storto. Riprova tra un momento.",
+ /* ---- Newsletter (Mailchimp) ---- */
+ "Free newsletter": "Newsletter gratuita",
+ "Italy, wherever you are": "L'Italia, ovunque tu sia",
+ "The best of OneClick Italy in your inbox: new stories, what's on, and news from Italian communities around the world.": "Il meglio di OneClick Italy nella tua casella: nuove storie, eventi e notizie dalle comunità italiane nel mondo.",
+ "Stay close to home": "Resta vicino a casa",
+ "Get the best of OneClick Italy in your inbox.": "Ricevi il meglio di OneClick Italy nella tua casella email.",
+ "First name": "Nome",
+ "Your email address": "Il tuo indirizzo email",
+ "Sign me up": "Iscrivimi",
+ "Free. Unsubscribe any time.": "Gratuita. Puoi disiscriverti quando vuoi.",
+ "Privacy": "Privacy",
+ "Close": "Chiudi",
+ "Please enter a valid email address.": "Inserisci un indirizzo email valido.",
+ "Nearly done! Mailchimp has opened in a new tab to finish signing you up. Then check your inbox and click the confirmation link.": "Quasi fatto! Mailchimp si è aperto in una nuova scheda per completare l'iscrizione. Poi controlla la tua casella e clicca sul link di conferma.",
+ "Yes, send me the free OneClick Italy newsletter.": "Sì, inviatemi la newsletter gratuita di OneClick Italy.",
+ "You can unsubscribe at any time.": "Puoi disiscriverti quando vuoi.",
+ "To get the newsletter, please add a valid email address.": "Per ricevere la newsletter, inserisci un indirizzo email valido.",
+ "To finish joining the newsletter, use the Mailchimp tab that opened, then check your inbox.": "Per completare l'iscrizione alla newsletter, usa la scheda di Mailchimp che si è aperta, poi controlla la tua casella.",
+ "Newsletter.": "Newsletter.",
+ "If you sign up for our newsletter, or tick the newsletter box on the Notice Board, your email address (and first name and location, if given) is sent to Mailchimp, which emails you to confirm before you are added. We only send the newsletter to people who have confirmed. Every newsletter has an unsubscribe link, and you can withdraw your consent at any time.": "Se ti iscrivi alla nostra newsletter, o spunti la casella della newsletter nella bacheca, il tuo indirizzo email (e nome e luogo, se indicati) viene inviato a Mailchimp, che ti scrive per chiederti conferma prima di aggiungerti. Inviamo la newsletter solo a chi ha confermato. Ogni newsletter contiene un link per disiscriversi e puoi revocare il consenso in qualsiasi momento."
 };

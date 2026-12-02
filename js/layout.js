@@ -163,7 +163,7 @@
       var s = document.currentScript;
       if (s) s.insertAdjacentHTML('beforebegin', headerHTML());
       wire();
-      onReady(function () { mountFooter(); if (LANG === 'it') translatePage(); });
+      onReady(function () { mountFooter(); (function () { var s = document.createElement('script'); s.src = ROOT + 'js/newsletter.js'; document.body.appendChild(s); })(); if (LANG === 'it') translatePage(); });
     }
   };
 
